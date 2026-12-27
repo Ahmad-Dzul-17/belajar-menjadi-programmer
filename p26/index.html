@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Mahasiswa P26</title>
+</head>
+<body>
+
+    <h1>Data Mahasiswa</h1>
+
+    <label for="token">Token API:</label>
+    <input type="password" id="token" placeholder="Masukkan token admin">
+    <button id="btnMuat">Muat Data</button>
+
+    <hr>
+
+    <h2>Tambah Mahasiswa</h2>
+
+    <form id="formTambah">
+        <input type="text" id="nama" placeholder="Nama" required>
+        <input type="text" id="nim" placeholder="NIM" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <button type="submit">Tambah</button>
+    </form>
+
+    <p id="pesan"></p>
+
+    <h2>Daftar Mahasiswa</h2>
+
+    <table border="1" cellpadding="8">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nama</th>
+                <th>NIM</th>
+                <th>Email</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody id="daftarMahasiswa"></tbody>
+    </table>
+
+    <script src="app.js"></script>
+</body>
+</html>
